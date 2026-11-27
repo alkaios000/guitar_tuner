@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer soft blue arc -->
+    <path
+        android:pathData="M28,66 A27,27 0 0,1 80,66"
+        android:strokeWidth="5"
+        android:strokeColor="#D6E4FA"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- Emerald green in-tune zone -->
+    <path
+        android:pathData="M45,40.5 A27,27 0 0,1 63,40.5"
+        android:strokeWidth="6.5"
+        android:strokeColor="#00B853"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- Center tuning needle -->
+    <path
+        android:fillColor="#1D64EC"
+        android:pathData="M54,32 L57,67 L54,73 L51,67 Z" />
+    <!-- Pivot hub -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1D64EC"
+        android:strokeWidth="3"
+        android:pathData="M54,62 A5.5,5.5 0 1,0 54,73 A5.5,5.5 0 1,0 54,62 Z" />
+</vector>
